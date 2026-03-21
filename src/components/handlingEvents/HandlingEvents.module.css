@@ -1,0 +1,15 @@
+.eventContainer{
+    border: 2px solid black;
+    width: 50%;
+    margin: 15px;
+    border-radius: 5px;
+    
+}
+
+
+
+.inputChange{
+    width: 80%;
+    margin-left: 30px;
+    
+}

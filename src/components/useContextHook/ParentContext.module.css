@@ -1,0 +1,14 @@
+.mainParentContext{
+    width: 800px;
+    border: 2px solid black;
+    background-color: lightgreen;
+    color: black;
+    margin-left: 200px;
+    padding-left: 50px;
+
+}
+
+
+.headingClass{
+    color: brown;
+}

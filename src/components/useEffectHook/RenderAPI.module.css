@@ -1,0 +1,11 @@
+.useeffecttable{
+    width: 90%;
+    border: 1px solid black;
+    margin-left: 40px;
+}
+
+.usetd{
+      
+    border: 1px solid black;
+    border: collapse;
+}

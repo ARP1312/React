@@ -1,0 +1,7 @@
+.useLayoutEffectMain{
+    width: 70%;
+    border: 2ps solid black;
+    background-color: lightsteelblue;
+    margin-left: 150px;
+    padding: 100px;
+}
